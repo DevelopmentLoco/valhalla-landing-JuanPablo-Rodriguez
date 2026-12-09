@@ -9,6 +9,19 @@
     <meta name="robots" content="index, follow">
     <meta name="referrer" content="strict-origin-when-cross-origin">
 
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-bg: #0D121C;
+        --color-surface: #1C2333;
+        --color-footer: #1E293B;
+        --color-accent: #D6F98A;
+        --color-principal: #FFFFFF;
+        --color-muted: #8A93A6;
+        --color-on-accent: #0D121C;
+        --color-error: #FF6B6B;
+      }
+    </style>
 
     <link rel="stylesheet" href="./css/styles.css">
 
@@ -41,18 +54,48 @@
         </nav>
     </header>   
 
-    <main>
+    <main class="px-4 lg:px-0">
         <!--Hero-->
-        <section class="">
+        <section>
             <h1 class="title">Soluciones inteligentes para hacer crecer <span class="span-title">tu negocio en línea</span></h1>
 
             <p class="text-center">Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.</p>  
 
-            <form action="" class="form-subscribe">
-                <input type="email" placeholder="example@gmail.com" id="correo" aria-label="Correo electrónico" required>
+            <div class="mt-5">
+                <form action="" class="form-subscribe">
+                    <input type="email" placeholder="example@gmail.com" id="correo" aria-label="Correo electrónico" required>
 
-                <button type="submit" class="buttom-submit">Suscribirme</button>
-            </form>
+                    <button type="submit" class="buttom-submit">Suscribirme</button>
+                </form>
+            </div>
+            
+        </section>
+
+        <!--Nosotros-->
+
+        <section id="#about" class="section-about  grid grid-cols-1 gap-4 md:grid-cols-2">
+
+            <div>
+                <span class="text-accent bg-surface border rounded-lg px-2">Auditar</span>
+                
+                <h2 class="text-3xl text-principal font-extrabold mt-4">El mejor lugar para auditar tu software</h2>
+
+                <p class="text-muted mt-4">Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos para corregir.</p>
+
+                <a href="#" class="mt-4 flex justify-center items-center gap-2 bg-accent w-36 rounded-lg">
+                    <span>Conoce mas</span>
+                    
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3" />
+                    </svg>
+
+                </a>
+            </div>
+
+            <div class="justify-self-end">
+                <img src="./assets/img/programmer.svg" alt="Una persona sentada programando" class="hidden md:block w-80 h-auto object-cover">
+            </div>
+            
         </section>
     </main>
 

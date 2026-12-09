@@ -1,5 +1,5 @@
 :root {
-    --color-accent: #FFB347;
+    --color-accent: #D6F98A;
     --bg-general: #0D121C;
     --color-buttoms: #D6F98A;
     --text-principal: #FFFFFF;
@@ -57,7 +57,7 @@ header {
     border-radius: var(--spacing-xsm);
     padding: 4px 12px;
     cursor: pointer;
-    color: var(--color-buttoms);
+    color: var(--color-accent);
 }
 
 .menu-button svg {
@@ -86,13 +86,13 @@ header {
 
 header .logo {
     text-decoration: none;
-    color: var(--color-buttoms);
+    color: var(--color-accent);
     font-size: var(--spacing-md);
 }
 
 header .logo:hover {
     outline: none;
-    border: 2px solid var(--color-buttoms);
+    border: 2px solid var(--color-accent);
 }
 
 nav a {
@@ -101,12 +101,12 @@ nav a {
 }
 
 nav a:hover {
-    border-bottom: 2px solid var(--color-buttoms);
+    border-bottom: 2px solid var(--color-accent);
 }
 
 nav a:focus {
     outline: none;
-    border-bottom: 2px solid  var(--color-buttoms);
+    border-bottom: 2px solid  var(--color-accent);
 }
 
 /* Abrir menú */
@@ -128,6 +128,10 @@ section {
     margin-bottom: var(--spacing-lg);
 }
 
+.section-about {
+    margin-top: 4rem;
+}
+
 .text-center {
     text-align: center;
 }
@@ -138,8 +142,8 @@ p {
 
 .title {
     font-size: var(--spacing-lg);
-    color: var(--color-buttoms);
-    background: linear-gradient(to right, var(--color-buttoms), white);
+    color: var(--color-accent);
+    background: linear-gradient(to right, var(--color-accent), white);
     background-clip: text;
     color: transparent;
     text-align: center;
@@ -160,7 +164,7 @@ p {
 
 #correo {
     color: var(--text-principal);
-    border: 2px solid var(--color-buttoms);
+    border: 2px solid var(--color-accent);
     border-radius: 999px;
     background-color: #1C2333;
     padding: 12px 20px;
@@ -175,7 +179,7 @@ p {
 }
 
 .buttom-submit {
-    background-color: var(--color-buttoms);
+    background-color: var(--color-accent);
     border: 2px solid #1C2333;
     border-radius: 999px;
     padding: 12px 24px;
