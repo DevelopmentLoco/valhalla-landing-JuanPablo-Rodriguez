@@ -21,6 +21,10 @@
         --color-on-accent: #0D121C;
         --color-error: #FF6B6B;
       }
+
+       @utility card {
+            @apply border border-surface rounded-lg bg-surface p-4 mb-4 flex flex-col gap-2;
+        }
     </style>
 
     <link rel="stylesheet" href="./css/styles.css">
@@ -218,6 +222,85 @@
                     </div>
                 </div>
 
+            </section>
+
+            <!--Testimonios Carrusel-->
+            <section class="mt-20 mb-20">
+
+                <span class="border rounded-lg bg-cards text-accent px-2">Opiniones</span>
+                    
+                <h2 class="text-3xl text-white font-poppins font-extrabold mt-4 mb-4">Lo que dicen nuestros clientes</h2>
+
+
+                <div class="relative w-full max-w-200 mx-auto overflow-hidden rounded-xl text-center">
+                    
+                    <!--Controles-->
+                    <input type="radio" id="radio1" name="carrusel" class="sr-only peer/uno" checked>
+                    <input type="radio" id="radio2" name="carrusel" class="sr-only peer/dos">
+                    <input type="radio" id="radio3" name="carrusel" class="sr-only peer/tres">
+
+                    <!--Tarjetas-->
+                    <div class="flex w-full transition-transform duration-500 text-left peer-checked/uno:translate-x-0
+                    peer-checked/dos:-translate-x-full
+                    peer-checked/tres:-translate-x-[200%]">
+                        
+                        <div class="card bg-accent w-full shrink-0">
+                        
+                            <div class="flex flex-row gap-4">
+                                    <div class="w-10 h-10 border rounded-full flex items-center justify-center shrink-0">
+                                        <img src="./assets/img/avatar-two.svg" alt="">
+                                    </div>
+
+                                    <div class="flex flex-col">
+                                        <h3 class="text-black text-2xl font-bold">Amelia Ortiz</h3>
+                                        <p class="text-black!">Gerente general</p>
+                                    </div>
+                                    
+                            </div>
+                            
+                            <p class="text-black!">Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.</p>
+                        </div>
+                        
+                        <div class="card w-full shrink-0">
+                        
+                            <div class="flex flex-row gap-4">
+                                    <div class="w-10 h-10 border rounded-full flex items-center justify-center shrink-0">
+                                         <img src="./assets/img/avatar-one.svg" alt="">
+                                    </div>
+
+                                    <div class="flex flex-col">
+                                        <h3 class="text-principal text-2xl font-bold">Jacobo Restrepo</h3>
+                                        <p class="text-principal">CTO</p>
+                                    </div>
+                                    
+                            </div>
+                            
+                            <p class="text-principal">Su revisión nos ayudó a lanzar la nueva versión sin incidentes.Ahora auditamos cada trimestre.</p>
+                        </div>
+
+                        <div class="card w-full shrink-0">
+                        
+                            <div class="flex flex-row gap-4">
+                                    <div class="w-10 h-10 border rounded-full flex items-center justify-center shrink-0">
+                                        <img src="./assets/img/avatar-three.svg" alt="">
+                                    </div>
+
+                                    <div class="flex flex-col">
+                                        <h3 class="text-principal text-2xl font-bold">Mariana Quintero</h3>
+                                        <p class="text-principal">Líder de producto</p>
+                                    </div>
+                                    
+                            </div>
+                            
+                            <p class="text-principal">Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno.</p>
+                        </div>
+                    </div>
+
+
+                    <label for="radio1" class="size-4 rounded-full bg-gray-400 cursor-pointer transition-colors peer-checked/uno:bg-blue-500 inline-block mt-4 mx-1"></label>
+                    <label for="radio2" class="size-4 rounded-full bg-gray-400 cursor-pointer transition-colors peer-checked/dos:bg-blue-500 inline-block mx-1"></label>
+                    <label for="radio3" class="size-4 rounded-full bg-gray-400 cursor-pointer transition-colors peer-checked/tres:bg-blue-500 inline-block mt-1"></label>
+                </div>
             </section>
     </main>
 
