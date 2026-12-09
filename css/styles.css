@@ -1,0 +1,127 @@
+:root {
+    --color-accent: #FFB347;
+    --bg-general: #0D121C;
+    --color-buttoms: #D6F98A; 
+
+    --spacing-xsm: 0.5rem;
+    --spacing-sm: 0.75rem;
+    --spacing-1: 1rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 2rem;
+    
+    
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-general);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-1);
+    
+}
+
+/* Ocultar checkbox visualmente */
+
+#menu {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    opacity: 0;
+}
+
+/* Botón hamburguesa */
+
+.menu-button {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xsm);
+    border: 1px solid var(--color-accent);
+    border-radius: var(--spacing-xsm);
+    padding: 4px 12px;
+    cursor: pointer;
+    color: var(--color-buttoms);
+}
+
+.menu-button svg {
+    display: flex;
+    align-items: center;
+    width: 24px;
+    height: 24px;
+}
+
+/* Indicador de foco para el teclado */
+
+#menu:focus-visible ~ .menu-button {
+    outline: 2px solid var(--color-accent);
+}
+
+/* Navbar */
+
+.navbar {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 16px;
+    padding-top: 24px;
+    margin-right: 2rem ;
+}
+
+header .logo {
+    text-decoration: none;
+    color: var(--color-buttoms);
+    font-size: var(--spacing-md);
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+}
+
+.title {
+    font-size: var(--spacing-lg);
+    color: var(--color-buttoms);
+}
+
+.span-title {
+    color: white;
+}
+
+
+
+/* Abrir menú */
+
+#menu:checked ~ .navbar {
+    display: flex;
+}
+
+/* Computadores */
+
+@media (min-width: 1024px) {
+
+    #menu,
+    .menu-button {
+        display: none;
+    }
+
+    .navbar {
+        display: flex;
+        flex-direction: row;
+        width: auto;
+        gap: 32px;
+        padding: 0;
+    }
+}
