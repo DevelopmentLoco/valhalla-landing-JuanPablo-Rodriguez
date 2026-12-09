@@ -21,11 +21,6 @@
 2. Utilicé Grid en las secciones Nosotros y Servicios para distribuir el contenido en una columna en móviles y dos columnas desde `md`. También utilicé Flexbox para organizar los elementos del menú y los formularios.
 3. Implementé el menú móvil con un checkbox, un label y el selector `#menu:checked ~ .navbar` para mostrar u ocultar la navegación sin escribir JavaScript propio.
 
-## Plus realizados
-
-- **Plus A:** No completado. Utilicé Tailwind CSS v4 mediante CDN en varias secciones para facilitar la maquetación responsive, pero no implementé la sección de precios solicitada con Tailwind v3 o Bootstrap 5.3.
-- **Plus B:** Documenté las consultas a la IA en [PROMPTS.md](./PROMPTS.md). No se acredita el mínimo de tres prompts con la consulta declarada.
-
 ## Declaración de uso de IA
 
 Sí. Consulté la sintaxis del selector CSS para el menú móvil. También utilicé IA para redactar esta documentación. El detalle se encuentra en [PROMPTS.md](./PROMPTS.md).
