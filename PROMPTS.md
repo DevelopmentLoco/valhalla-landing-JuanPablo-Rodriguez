@@ -12,8 +12,4 @@
 
 La consulta declarada me sirvió para recordar la sintaxis de CSS. El selector permite seleccionar la navegación que aparece después del checkbox cuando este está marcado. No tengo un ejemplo confirmado de una respuesta incorrecta de la IA en esta consulta.
 
-## Uso de IA en la documentación
 
-Utilicé ChatGPT para redactar README.md y PROMPTS.md a partir de mi proyecto y los requisitos de la prueba. No se modificó el código del proyecto durante esta tarea.
-
-Solo se documenta la consulta de desarrollo declarada por el autor; no se inventan prompts para alcanzar el mínimo del Plus B.
