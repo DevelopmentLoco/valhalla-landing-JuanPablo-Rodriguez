@@ -1,8 +1,8 @@
 # Valhalla Landing Page
 
 - **Nombre completo:** Juan Pablo Rodríguez Zapata
-- **Clan:** [Completar]
-- **Cohorte:** [Completar]
+- **Clan:** Turing
+- **Cohorte:** 8+
 
 ## Enlaces
 
