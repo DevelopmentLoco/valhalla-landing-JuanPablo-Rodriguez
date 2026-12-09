@@ -189,12 +189,15 @@ p {
 }
 
 .buttom-submit:hover {
-    background-color: var(--color-secondary);
+    background-color: var(--text-secondary);
+    color: var(--text-principal);
 }
 
 .buttom-submit:focus-visible {
-    outline: 2px solid var(--color-secondary);
+    outline: 2px solid var(--text-secondary);
     outline-offset: 4px;
+    color: var(--text-principal);
+    background-color: var(--text-secundary);
 }
 
 @media (min-width: 768px) {

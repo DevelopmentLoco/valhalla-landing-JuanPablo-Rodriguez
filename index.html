@@ -82,7 +82,7 @@
 
                 <p class="text-muted mt-4">Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos para corregir.</p>
 
-                <a href="#" class="mt-4 flex justify-center items-center gap-2 bg-accent w-36 rounded-lg">
+                <a href="#" class="mt-4 flex justify-center items-center gap-2 bg-accent w-36 rounded-lg hover:bg-muted hover:text-principal focus:bg-muted focus:text-principal">
                     <span>Conoce mas</span>
                     
                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
@@ -130,6 +130,95 @@
                 </li>
             </ol>
         </section>
+
+        <!--Preguntas Frecuentes-->
+
+            <section class="mt-20 mb-20 grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <div>
+                    <h2 class="text-3xl text-principal font-extrabold mb-4">Preguntas frecuentes</h2>
+                    
+                    <div class="py-4 border-t-2 border-b-2 border-slate-300">
+
+                        <input type="checkbox" id="before-pay" class="peer sr-only">
+
+                        <div class="flex flex-row items-center justify-between">
+                            <p class="text-principal font-bold">¿Cómo me registro en el servicio?</p>
+
+                            <div class="border rounded-full border-accent bg-accent w-8 h-8 flex items-center justify-center hover:bg-surface">
+                                <label for="before-pay" class="cursor-pointer">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-7 stroke-[2.5]">
+                                        <path d="M10.75 4.75a.75.75 0 0 0-1.5 0v4.5h-4.5a.75.75 0 0 0 0 1.5h4.5v4.5a.75.75 0 0 0 1.5 0v-4.5h4.5a.75.75 0 0 0 0-1.5h-4.5v-4.5Z" />
+                                    </svg>
+
+                                </label>
+                            </div>
+
+                        </div>
+
+                        <p class="hidden peer-checked:block text-principal mt-2">Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+                    </div>
+
+                    <div class="py-4 border-b-2 border-slate-300">
+
+                        <input type="checkbox" id="membership" class="peer sr-only">
+
+                        <div class="flex flex-row items-center justify-between">
+                            <p class="text-principal font-bold">¿Qué debo preparar antes de empezar?</p>
+
+                            <div class="border rounded-full border-accent bg-accent w-8 h-8 flex items-center justify-center hover:bg-surface">
+                                <label for="membership" class="cursor-pointer">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-7 stroke-[2.5]">
+                                        <path d="M10.75 4.75a.75.75 0 0 0-1.5 0v4.5h-4.5a.75.75 0 0 0 0 1.5h4.5v4.5a.75.75 0 0 0 1.5 0v-4.5h4.5a.75.75 0 0 0 0-1.5h-4.5v-4.5Z" />
+                                    </svg>
+
+                                </label>
+                            </div>
+
+                        </div>
+
+                        <p class="hidden peer-checked:block text-principal mt-2">Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
+                    </div>
+                    
+                    <div class="py-4 border-b-2 border-slate-300">
+
+                        <input type="checkbox" id="plan" class="peer sr-only">
+
+                        <div class="flex flex-row items-center justify-between">
+                            <p class="text-principal font-bold">¿Mi empresa necesita un equipo técnico propio?</p>
+
+                            <div class="border rounded-full border-accent bg-accent w-8 h-8 flex items-center justify-center hover:bg-surface">
+                                <label for="plan" class="cursor-pointer">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-7 stroke-[2.5]">
+                                        <path d="M10.75 4.75a.75.75 0 0 0-1.5 0v4.5h-4.5a.75.75 0 0 0 0 1.5h4.5v4.5a.75.75 0 0 0 1.5 0v-4.5h4.5a.75.75 0 0 0 0-1.5h-4.5v-4.5Z" />
+                                    </svg>
+
+                                </label>
+                            </div>
+
+                        </div>
+
+                        <p class="hidden peer-checked:block text-principal mt-2">No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades</p>
+                    </div>
+                    
+                </div>
+
+                <div class="mt-4">
+                    <h3 class="text-2xl text-principal font-bold">¿Cómo podemos ayudarte?</h3>
+
+                    <p class="mt-2 text-slate-300">Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
+
+                    <div>
+                        <form action="" class="mt-4 flex flex-col items-center justify-center gap-4 md:flex-row">
+
+                            <input type="email" placeholder="tucorreo@ejemplo.com" class="border rounded-lg px-2 py-2 text-slate-300 focus:outline-none focus:ring-2 focus:ring-accent">
+
+                            <button type="submit" class="border border-accent rounded-lg px-2 py-2 bg-accent hover:bg-surface hover:text-principal focus:bg-surface focus:text-white focus:outline-none focus:ring-1 focus:ring-accent cursor-pointer">Suscribirme</button>
+                        </form>
+                    </div>
+                </div>
+
+            </section>
     </main>
 
     <footer>
